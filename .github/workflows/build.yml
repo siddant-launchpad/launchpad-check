@@ -1,0 +1,7 @@
+name: build
+on: { push: { branches: [main] } }
+permissions: {}
+jobs:
+  build:
+    uses: siddant-launchpad/launchpad/.github/workflows/signing-check.yml@main
+    permissions: { contents: read, packages: write, id-token: write }
