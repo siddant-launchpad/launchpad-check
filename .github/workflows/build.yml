@@ -4,4 +4,5 @@ permissions: {}
 jobs:
   build:
     uses: siddant-launchpad/launchpad/.github/workflows/signing-check.yml@main
+    with: { image: launchpad-check-2 }
     permissions: { contents: read, packages: write, id-token: write }
